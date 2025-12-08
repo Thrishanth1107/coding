@@ -256,6 +256,8 @@ void updateStudent() {
         remove(TEMP_FILE);
     }
 }
+
+// DELETE STUDENT
 void deleteStudent() {
     FILE *fp = fopen(STUDENT_FILE, "r");
     FILE *temp = fopen(TEMP_FILE, "w");
